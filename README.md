@@ -1,1 +1,0 @@
-# beit-el-gebna-new
